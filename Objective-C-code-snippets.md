@@ -1,2 +1,0 @@
-# Literals in Objective C
-
